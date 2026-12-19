@@ -1,0 +1,5 @@
+{"Version": "2012-10-17", "Statement": [
+  {"Sid": "AppReadStatements", "Effect": "Allow", "Action": ["s3:GetObject"],
+   "Resource": "arn:aws:s3:::finserve-statements/${aws:PrincipalTag/tenant}/*"},
+  {"Sid": "AppReadSecret", "Effect": "Allow", "Action": ["secretsmanager:GetSecretValue"],
+   "Resource": "arn:aws:secretsmanager:*:*:secret:finserve/app-*"}]}
